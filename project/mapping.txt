@@ -1,0 +1,24 @@
+// File to correlate first character to Budget; not used in program
+User
+F - Name
+J - Occupation
+O - Income
+Needs
+R - Housing
+U - Utilities
+I - Insurance
+G - Groceries
+H - Healthcare
+T - Transportation
+P - Peronal Care
+C - Credit Card Payments
+Wants
+A - Amusement
+S - Shopping
+D - Dining Out
+B - Subscription
+Savings
+M - Retirement
+N - Investing
+E - Emergencies
+Y - Dept Repayment

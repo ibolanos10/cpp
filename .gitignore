@@ -1,0 +1,20 @@
+# Compiled files
+*.o
+*.out
+*.exe
+*.obj
+*.a
+*.dylib
+*.so
+
+# Build directories
+build/
+cmake-build-*/
+
+# macOS files
+.DS_Store
+*.dSYM/
+
+# IDE settings
+.idea/
+.vscode/

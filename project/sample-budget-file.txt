@@ -1,0 +1,56 @@
+F - Sample Name
+0
+J - Sample Occupation
+0
+O - Income
+5000
+R - Housing
+1250
+G - Groceries
+300
+H - Healthcare
+200
+T - Transportation
+200
+P - Personal Care
+80
+C - Credit Card Payments
+80
+U - Electricity and Gas
+60
+U - Water
+50
+U - Internet
+80
+U - Phone
+50
+U - Trash
+20
+I - Auto
+120
+I - Life
+30
+A - Amusement
+400
+S - Shopping
+300
+D - Dining Out
+300
+B - Netflix
+25
+B - Disney+
+15
+B - Paramount+
+8
+B - HBO
+15
+B - Amazon Prime
+10
+M - Retirement
+400
+N - Investing
+100
+E - Emergencies
+300
+Y - Dept Repayment
+100
